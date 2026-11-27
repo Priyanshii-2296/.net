@@ -6,13 +6,8 @@ using System.Web.UI.WebControls;
 
 public partial class Dashboard : System.Web.UI.Page
 {
-    private string ConnectionString
-    {
-        get
-        {
-            return ConfigurationManager.ConnectionStrings["PlacementDB"].ConnectionString;
-        }
-    }
+    private string ConnectionString => ConfigurationManager.ConnectionStrings["PlacementDB"].ConnectionString;
+
     protected void Page_Load(object sender, EventArgs e)
     {
         if (!IsPostBack)
